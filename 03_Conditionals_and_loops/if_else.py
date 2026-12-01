@@ -21,7 +21,7 @@ You are a minor.
 """
 
 '''
-a shorter way to write an if-else statement is to use a ternary operator.
+another shorter way to write an if-else statement is to use a ternary operator.
 
 1. Normal if-else statement
 age = 20

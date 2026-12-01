@@ -11,13 +11,14 @@ Display:
     - Strong password
     - Weak password
 
+using for loop, while loop, isdigit(), isupper(), len() and any() functions
 '''
 
 print("----Password Strength Checker----")
 password = input("Enter a password: ")
 while not (len(password) >= 8 and
-           any(char.isdigit() for char in password) and
-           any(char.isupper() for char in password)):
+           any(x.isdigit() for x in password) and
+           any(x.isupper() for x in password)):
     print("Weak password make shure it has at least 8 characters, "
           "contains at least one digit, and contains at least one uppercase letter.")
     password = input("Enter a password: ")

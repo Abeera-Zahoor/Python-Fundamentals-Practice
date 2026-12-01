@@ -13,15 +13,13 @@ For example:
 
 '''
 if statement : executes code only when its condition is True
- Syntax:
-    if condition:    # Code to execute
-'''
-
-
 Example:
 
-age = 20if age >= 18: print("You are eligible to vote.")
+age = 20
+if age >= 18:
+    print("You are eligible to vote.")
 
 
 Output:
 You are eligible to vote.
+'''

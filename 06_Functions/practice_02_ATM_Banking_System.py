@@ -69,7 +69,7 @@ def deposit_money():
 
 
 def withdraw_money():
-    global balance  # why whywhwy
+    global balance  # why again declare global here, if already declared in deposit_money() function
     amount_to_withdraw = int(input("\nEnter the amount to withdraw:"))
     if amount_to_withdraw <= 0:
         print("Invalid withdrawal amount. Please enter a positive amount.")

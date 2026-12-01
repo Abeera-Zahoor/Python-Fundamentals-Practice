@@ -1,0 +1,60 @@
+1. Basics
+
+    What is Python, and why is it popular?
+    What is the difference between a list, tuple, set, and dictionary?
+    What is the difference between mutable and immutable types? Give examples.
+    What are Python's data types?
+    What is the difference between == and is?
+    What is type casting?
+    What is indentation, and why does Python need it?
+    What are *args and **kwargs?
+    What is the difference between break, continue, and pass?
+
+2. Functions and scope
+
+    What is the difference between a function and a method?
+    What are local and global variables?
+    What is a lambda function?
+    What is the difference between return and print?
+    What are default arguments?
+    What is recursion?
+    What is a decorator? What is a generator?
+
+3. Data structures and strings
+ 
+    How do you reverse a string or a list?
+    How do you remove duplicates from a list?
+    What is list slicing?
+    What is list comprehension? Write one.
+    How do you sort a dictionary by value?
+    What is the difference between append() and extend()?
+    What is the difference between shallow copy and deep copy?
+
+4. Object-oriented programming
+
+    What are classes and objects?
+    What is __init__?
+    What is self?
+    What are inheritance, polymorphism, encapsulation, and abstraction?
+    What is the difference between a class method and a static method?
+
+5. Error and file handling
+
+    What is exception handling? How do try, except, else, and finally work?
+    How do you read and write a file?
+    What is the with statement?
+
+6. Modules and libraries
+
+    What is the difference between a module and a package?
+    What is pip? What is a virtual environment?
+    What is the difference between import x and from x import y?
+
+7. Basic coding tasks
+
+    Reverse a string.
+    Check if a number is prime, or if a string is a palindrome.
+    Print the Fibonacci series.
+    Find the largest number in a list.
+    Count the frequency of words or characters.
+    FizzBuzz.

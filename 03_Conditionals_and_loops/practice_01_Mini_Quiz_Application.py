@@ -9,6 +9,8 @@ Requirements:
 - Display the final score.
 - Display a message based on the score.
 
+using for loop, if_else statements, nested if-else, or, and f-strings.
+
 '''
 
 score = 0
